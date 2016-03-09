@@ -23,7 +23,7 @@
 
 `xdebug.remote_handler=dbgp`
 
-4. Reiniciar el apache
+4.Reiniciar el apache
 
 ## Instalar la Java Virtual Machine
 
