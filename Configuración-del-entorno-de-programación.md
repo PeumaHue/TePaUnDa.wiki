@@ -11,7 +11,7 @@
 
 1. Descargar la dll **php_xdebug-2.4.0-5.6-vc11.dll** de https://xdebug.org/files/php_xdebug-2.4.0-5.6-vc11.dll .
 2. Copiar la dll descargada a C:\Bitnami\wampstack-5.6.19-0\php\ext .
-3. Editar el archivo C:\Bitnami\wampstack-5.6.19-0\php\php.ini , descomentando las siguientes lineas para que queden así:
+3. Editar el archivo C:\Bitnami\wampstack-5.6.19-0\php\php.ini , buscando la entrada [XDebug] y descomentando las siguientes lineas para que queden así:
 
 `zend_extension="C:\Bitnami\wampstack-5.6.19-0\php\ext\php_xdebug-2.4.0-5.6-vc11.dll"`
  
@@ -34,4 +34,5 @@
 
 1. Descargar el Eclipse para PHP Development Tools (PDT) de https://eclipse.org/pdt/ .
 2. Descomprimir en el directorio deseado, usualmente C:\eclipse .
+
 
