@@ -11,7 +11,7 @@
 
 1. Descargar la dll **php_xdebug-2.4.0-5.6-vc11.dll** de https://xdebug.org/files/php_xdebug-2.4.0-5.6-vc11.dll .
 2. Copiar la dll descargada a C:\Bitnami\wampstack-5.6.19-0\php\ext .
-3. Editar el archivo C:\Bitnami\wampstack-5.6.19-0\php\php.ini , buscando la entrada [XDebug] y descomentando las siguientes lineas para que queden así:
+3. Editar el archivo C:\Bitnami\wampstack-5.6.19-0\php\php.ini , buscando la entrada **[XDebug]** y descomentando las siguientes lineas para que queden así:
 
 `zend_extension="C:\Bitnami\wampstack-5.6.19-0\php\ext\php_xdebug-2.4.0-5.6-vc11.dll"`
  
@@ -34,5 +34,12 @@
 
 1. Descargar el Eclipse para PHP Development Tools (PDT) de https://eclipse.org/pdt/ .
 2. Descomprimir en el directorio deseado, usualmente C:\eclipse .
+3. Setear el default workspace en C:\Bitnami\wampstack-5.6.19-0\apache2\htdocs y tildar la opción para que no vuelva a preguntar.
 
+## Configurar Eclipse para debuggear con xdebug
+
+1. Abrir eclipse, ingresar a Window -> Preferences -> PHP -> Servers, seleccionar el Default PHP Web Server y editarlo.
+2. En la primer solapa (Server), cambiar la Base URL por http://localhost:8080 .
+3. En la segunda solapa (Debugger), seleccionar la opción XDebug en el combo Debugger y verificar que el puerto sea 9000 y que no este tiladada la opción Use Proxy, guardar todos los cambios.
+4. Ingresar a Window -> Preferences -> General -> Web Browser, y seleccionar la opción Use external web browser y tildar Internet Explorer.
 
