@@ -11,7 +11,12 @@
 
 1. Descargar la dll **php_xdebug-2.4.0-5.6-vc11.dll** de https://xdebug.org/files/php_xdebug-2.4.0-5.6-vc11.dll .
 2. Copiar la dll descargada a C:\Bitnami\wampstack-5.6.19-0\php\ext .
-3. 
+3. Editar el archivo C:\Bitnami\wampstack-5.6.19-0\php\php.ini , descomentando las siguientes lineas:
+zend_extension="C:\Bitnami\wampstack-5.6.19-0\php\ext\php_xdebug-2.4.0-5.6-vc11.dll"
+xdebug.remote_enable=true
+xdebug.remote_host=127.0.0.1
+xdebug.remote_port=9000
+xdebug.remote_handler=dbgp
 
 ## Instalar la Java Virtual Machine
 
