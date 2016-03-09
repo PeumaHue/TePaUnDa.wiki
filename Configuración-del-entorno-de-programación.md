@@ -2,6 +2,12 @@
 
 **Prerrequisitos:** Es necestario contar con el WAMP Stack instalado, de lo contrario descargarlo e instalarlo desde https://bitnami.com/stack/wamp
 
+## Instalar xdebug
+
+1. Descargar la dll php_xdebug-2.4.0-5.6-vc11.dll de https://xdebug.org/files/php_xdebug-2.4.0-5.6-vc11.dll .
+2. Copiar la dll descargada a C:\Bitnami\wampstack-5.6.19-0\php\ext
+3. 
+
 ## Instalar la Java Virtual Machine
 
 1. Descargar la JVM de http://www.java.com/es/download/windows_xpi.jsp y seguir el proceso de instalación.
