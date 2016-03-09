@@ -41,5 +41,5 @@
 1. Abrir eclipse, ingresar a Window -> Preferences -> PHP -> Servers, seleccionar el Default PHP Web Server y editarlo.
 2. En la primer solapa (Server), cambiar la Base URL por http://localhost:8080 .
 3. En la segunda solapa (Debugger), seleccionar la opción XDebug en el combo Debugger y verificar que el puerto sea 9000 y que no este tiladada la opción Use Proxy, guardar todos los cambios.
-4. Ingresar a Window -> Preferences -> General -> Web Browser, y seleccionar la opción Use external web browser y tildar Internet Explorer.
+4. Ingresar a Window -> Preferences -> General -> Web Browser, y seleccionar la opción Use external web browser y tildar Internet Explorer, guardar todos los cambios.
 
