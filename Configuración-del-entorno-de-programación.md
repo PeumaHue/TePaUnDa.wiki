@@ -23,6 +23,8 @@
 
 `xdebug.remote_handler=dbgp`
 
+4. Reiniciar el apache
+
 ## Instalar la Java Virtual Machine
 
 1. Descargar la JVM de http://www.java.com/es/download/windows_xpi.jsp y seguir el proceso de instalación.
