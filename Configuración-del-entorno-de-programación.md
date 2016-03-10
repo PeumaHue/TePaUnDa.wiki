@@ -27,12 +27,12 @@
 
 ## Instalar la Java Virtual Machine
 
-1. Descargar la JVM y seguir el proceso de instalación.
+1. Descargar la JVM (Versión 8) y seguir el proceso de instalación.
 2. El instalador puede advertir si queremos desinstalar las versiones viejas existentes, aceptar y continuar.
 
 ## Instalar Eclipse PHP PDT
 
-1. Descargar el Eclipse para PHP Development Tools (PDT).
+1. Descargar el Eclipse para PHP Development Tools (PDT) (Versión Mars.2 Release (4.5.2)).
 2. Descomprimir en el directorio deseado, usualmente C:\eclipse .
 3. Setear el default workspace en C:\Bitnami\wampstack-5.6.19-0\apache2\htdocs y tildar la opción para que no vuelva a preguntar.
 
