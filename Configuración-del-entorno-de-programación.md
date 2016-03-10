@@ -1,6 +1,6 @@
 # Pasos a seguir para instalar y configurar el eclipse para php
 
-#### IMPORTANTE: No descargar ninguna aplicación desde internet ya que pueden diferir las versiones, descargar todo de la carpeta compartida \\10.86.39.161\PeumaHue, salvo que se indique otra cosa.
+#### IMPORTANTE: No descargar ninguna aplicación desde internet ya que pueden diferir las versiones, descargar todo de la carpeta compartida \\\10.86.39.161\PeumaHue, salvo que se indique otra cosa.
 
 ## Instalar WAMP Stack
 
