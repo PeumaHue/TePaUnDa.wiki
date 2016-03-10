@@ -1,5 +1,7 @@
 # Pasos a seguir para instalar y configurar el eclipse para php
 
+#### IMPORTANTE: No descargar ninguna aplicación desde internet ya que pueden diferir las versiones, descargar todo de la carpeta compartida, salvo que se indique otra cosa.
+
 ## Instalar WAMP Stack
 
 1. Descargar WAMP Stack (Versión 5.6.19-0).
