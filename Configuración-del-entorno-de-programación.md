@@ -49,11 +49,11 @@
 
 1. Descargar e instalar Git desde la carpeta soft\Git. Verificar que todos las opciones se encuentren asociadas al entorno Windows.  Continuar con la instalación hasta el final.  
 2. Descargar e instalar TortoiseGit desde la carpeta soft\Git.  Realizar la instalación por defecto y continuar hasta el final. 
-2.1 Instalar el pack de lenguaje (opcional). Una vez instalado realizar el cambio ingresando en Configuraciones -> General: Lenguaje  
-2.2 Habilitar el paso a través del proxy ingresando en Configuraciones -> Redes: Habilitar servidor proxy y completar los datos.
-2.3 Crear el repositorio inicial posicionándose en la ubicación de destino. Ingresar al menú contextual (botón derecho) y seleccionar Git Clonar. Completar lo datos requeridos. Con este paso se clonara la carpeta de desarrollo a partir del Master (rama base) y tendra como nombre por defecto, Origin. 
-2.4 Posicionarse sobre la carpeta creada en el punto anterior, ingresar en el menu contextual y seleccionar TortoiseGit -> Configuraciones.
-2.5 Seleccionar Git -> Remoto, elejir el servidor remoto, por defecto, Origin y completar en la URL con el usuario y clave de la siguiente forma :  https://<usuario>:<clave>@github.com/peumahue/tepaunda     
+2. 1. Instalar el pack de lenguaje (opcional). Una vez instalado realizar el cambio ingresando en Configuraciones -> General: Lenguaje  
+2. 2. Habilitar el paso a través del proxy ingresando en Configuraciones -> Redes: Habilitar servidor proxy y completar los datos.
+2. 3. Crear el repositorio inicial posicionándose en la ubicación de destino. Ingresar al menú contextual (botón derecho) y seleccionar Git Clonar. Completar lo datos requeridos. Con este paso se clonara la carpeta de desarrollo a partir del Master (rama base) y tendra como nombre por defecto, Origin. 
+2. 4. Posicionarse sobre la carpeta creada en el punto anterior, ingresar en el menu contextual y seleccionar TortoiseGit -> Configuraciones.
+2. 5. Seleccionar Git -> Remoto, elejir el servidor remoto, por defecto, Origin y completar en la URL con el usuario y clave de la siguiente forma :  https://<usuario>:<clave>@github.com/peumahue/tepaunda     
 
 
  
