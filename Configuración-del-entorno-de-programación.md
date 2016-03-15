@@ -53,7 +53,7 @@
 4. Habilitar el paso a través del proxy ingresando en Configuraciones -> Redes: Habilitar servidor proxy y completar los datos.
 5. Crear el repositorio inicial posicionándose en la ubicación de destino. Ingresar al menú contextual (botón derecho) y seleccionar Git Clonar. Completar lo datos requeridos. Con este paso se clonara la carpeta de desarrollo a partir del Master (rama base) y tendra como nombre por defecto, Origin. 
 6. Posicionarse sobre la carpeta creada en el punto anterior, ingresar en el menu contextual y seleccionar TortoiseGit -> Configuraciones.
-7. Seleccionar Git -> Remoto, elejir el servidor remoto, por defecto, Origin y completar en la URL con el usuario y clave de la siguiente forma :  https://<usuario>:<clave>@github.com/peumahue/tepaunda     
+7. Seleccionar Git -> Remoto, elejir el servidor remoto, por defecto, Origin y completar en la URL con el usuario y clave de la siguiente forma :  https://usuario:clave@github.com/peumahue/tepaunda     
 
 
  
